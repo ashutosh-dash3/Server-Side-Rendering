@@ -1,0 +1,19 @@
+<form action="/api/update" method="post">
+    <input type="text" name="id" value="<%=user._id %>" hidden>
+    <input type="text" name="name" id="name" value="<%=user.name %>"><br>
+    <input type="email" name="email" id="email" value="<%=user.email %>"><br>
+    <input type="password" name="password" id="password" value="<%=user.password %>"><br>
+    <input type="text" name="phone" id="phone" value="<%=user.phone %>"><br>
+    <input type="text" name="age" id="age" value="<%=user.age %>"><br>
+    Gender:
+    <input type="radio" name="gender" id="gender" value="male" <% if (user.gender=='male' ) {%>
+    checked
+    <% } %>>Male
+        <input type="radio" name="gender" id="gender" value="female" <% if (user.gender=='female' ) {%>
+        checked
+        <% } %>>Female
+            <input type="radio" name="gender" id="gender" value="others" <% if (user.gender=='others' ) {%>
+            checked
+            <% } %>>others
+                <input type="submit" name="btn" id="btn" value="Update">
+</form> 
